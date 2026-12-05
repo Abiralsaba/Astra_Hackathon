@@ -1,0 +1,20 @@
+ASTRA anatomical & studio asset credits (Aethermind 2026 Round 1 Prototype)
+
+1. HuBMAP Human Reference Atlas 3D Heart & Blood Vasculature (cardiac-hero.glb)
+Adapted from two HuBMAP Human Reference Atlas models by Kristen Browne and Heidi Schlehlein (2024):
+- 3D Reference Organ for Heart, Female v1.3
+  https://doi.org/10.48539/HBM449.SHRV.225
+- 3D Reference Organ for Blood Vasculature, Female v1.3
+  https://doi.org/10.48539/HBM322.KKFC.394
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Modifications: ASTRA combines selected chambers, great vessels, and epicardial coronary
+meshes, centers and scales the geometry, and applies procedural glass/clinical shaders
+and an illustrative rhythmic heartbeat visual animation.
+
+2. Studio Reflection Environment Map (heart-studio.webp)
+Lebombo panorama by Greg Zaal, Poly Haven.
+https://polyhaven.com/a/lebombo
+License: Creative Commons Zero (CC0 1.0 Public Domain).
