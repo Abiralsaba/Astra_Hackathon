@@ -9,7 +9,7 @@
 > **Important Prototype Status Disclosure (Aethermind 2026 — Round 1):**
 > This repository contains **exclusively ASTRA's standalone Round 1 frontend prototype** — the landing page, responsive layouts, UI animations, static/visual 3D previews, and clickable interface mockups powered solely by **static mock data**.
 >
-> In strict compliance with **Aethermind 2026 Round 1 rules (prior to December 11, 2026 at 12:00 PM)**, this repository intentionally contains **zero functional computer vision, zero webcam capture or hand-tracking algorithms, zero surgical physics simulation engines, zero AI/ML runtime models, and zero backend, API, or database integrations**. All functional CV, surgical simulation physics, and backend services are reserved for Round 2.
+> In strict compliance with **Aethermind 2026 Round 1 rules (prior to December 11, 2026 at 12:00 PM)**, this repository intentionally contains **zero functional computer vision, zero webcam capture or hand-tracking algorithms, zero surgical physics simulation engines, zero AI/ML runtime models, and zero backend, API, or database integrations**.
 
 ---
 
