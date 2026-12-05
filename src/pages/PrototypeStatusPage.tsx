@@ -105,9 +105,6 @@ export function PrototypeStatusPage() {
           <Link to="/library" className="academy-ghost-btn">
             Browse Training Catalog
           </Link>
-          <a href="/models/cardiac-hero-credit.txt" className="academy-textlink">
-            View 3D Asset Credits (CC-BY-4.0 / CC0)
-          </a>
         </div>
       </div>
     </div>

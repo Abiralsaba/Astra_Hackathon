@@ -23,7 +23,6 @@ export function Footer() {
             <h2>Round 1 Submission</h2>
             <Link to="/#about">About ASTRA</Link>
             <Link to="/roadmap">Development status &amp; roadmap</Link>
-            <a href="/models/cardiac-hero-credit.txt">3D Model credits (CC-BY-4.0)</a>
           </nav>
         </div>
         <div className="footer-legal">
@@ -31,7 +30,6 @@ export function Footer() {
           <p>
             Aethermind 2026 Round 1 Frontend Prototype — static landing page, visual 3D previews, and clickable UI mockups using mock data only. No computer vision, physics simulation, AI/ML, or backend services are active in this build.
           </p>
-          <a href="/models/cardiac-hero-credit.txt">Model credits</a>
         </div>
       </div>
     </footer>

@@ -1,6 +1,6 @@
 # Third-Party Software & Asset Attributions
 
-ASTRA's Aethermind 2026 Round 1 frontend prototype incorporates open-source libraries and openly licensed 3D/visual reference assets. Full credit and licensing information is preserved below and in [`public/models/cardiac-hero-credit.txt`](./public/models/cardiac-hero-credit.txt).
+ASTRA's Aethermind 2026 Round 1 frontend prototype incorporates open-source libraries and openly licensed 3D/visual reference assets. Full credit and licensing information is preserved below.
 
 ---
 
